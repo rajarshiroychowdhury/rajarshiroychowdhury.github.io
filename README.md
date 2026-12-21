@@ -1,3 +1,13 @@
+# Rajarshi Roychowdhury
+
+The [website](https://rajarshiroychowdhury.com/) builds with Jekyll. Edit the source on `master`. The existing deploy workflow publishes the generated site to `gh-pages`. Keep the root `CNAME` file so the custom domain stays connected.
+
+- Edit the homepage in `_pages/profile.html`. The full biography and news remain in `_pages/about.md` at `/bio/`.
+- Edit the searchable archive at `/research/` in `assets/profile/publications.js`. Featured papers and topic links in `assets/profile/site.js` reference records by DOI. The original BibTeX bibliography remains at `/publications/` and is maintained separately.
+- Edit talks, panels, awards and service in `_pages/activities.html`. Use the event date and role attributes for filtering.
+- The homepage résumé buttons request a copy by email. To offer a direct download, set `cvFile` in `assets/profile/site.js` to a current PDF path such as `/assets/pdf/resume.pdf`.
+- Shared navigation and link previews live in `_layouts/profile.html`. The share image is `assets/profile/rajarshi-grid.jpg` (1200 × 630).
+
 # al-folio
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
 [maintainers]: https://img.shields.io/badge/maintainers-4-success.svg 'Number of maintainers'

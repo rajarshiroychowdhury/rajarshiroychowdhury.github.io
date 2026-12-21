@@ -1,7 +1,7 @@
 ---
 layout: about
 title: About
-permalink: /
+permalink: /bio/
 # subtitle: <a href='#'>Affiliations</a>. Power Systems Engineer, Researcher, Applied Mathematician
 subtitle: Power Systems Leader | Utility Strategy & Advisory 
 
