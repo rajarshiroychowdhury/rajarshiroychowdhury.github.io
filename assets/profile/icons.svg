@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8m-8 4h6"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="scholar" viewBox="0 0 24 24" stroke="none" fill="currentColor"><path d="M12 1 0 10l4.8 3.6a7.5 7.5 0 0 1 14.4 0L24 10Z"/><circle cx="12" cy="16" r="6.5"/></symbol>
+  <symbol id="linkedin" viewBox="0 0 24 24" stroke="none" fill="currentColor"><path fill-rule="evenodd" d="M4 1h16a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3V4a3 3 0 0 1 3-3Zm1 8v10h3V9H5Zm1.5-5a1.75 1.75 0 1 0 .01 3.5A1.75 1.75 0 0 0 6.5 4ZM10 9v10h3v-5.2c0-3 3.5-3.2 3.5-.1V19h3v-6c0-4.9-4.7-5.1-6.5-2.8V9Z"/></symbol>
+  <symbol id="orcid" viewBox="0 0 24 24" stroke="none" fill="currentColor"><path fill-rule="evenodd" d="M12 .5a11.5 11.5 0 1 1 0 23 11.5 11.5 0 1 1 0-23ZM6.3 8.8h1.6v9.1H6.3ZM7.1 5a1.08 1.08 0 1 1 0 2.16A1.08 1.08 0 1 1 7.1 5Zm3.3 1.3v11.6h3.7a5.8 5.8 0 1 0 0-11.6ZM12 7.8v8.6h2.1a4.3 4.3 0 1 0 0-8.6Z"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+</svg>
